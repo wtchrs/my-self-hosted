@@ -25,7 +25,7 @@ VAULTWARDEN_EMAIL="admin@example.com"
 VAULTWARDEN_SIGNUPS_ALLOWED="true" # Change this to false after you sign up and restart `vaultwarden`.
 ```
 
-After editing the `compose.yaml` file, you are ready to run `Vaultwarden`.
+After editing the `.env` file, you are ready to run `Vaultwarden`.
 
 ```bash
 docker compose up -d
