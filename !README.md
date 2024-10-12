@@ -11,7 +11,7 @@ This configuration uses [caddy](https://caddyserver.com/) for a reverse proxy.
 Clone this gist and create `.env` file:
 
 ```bash
-git clone https://gist.github.com/<gist_id>.git
+git clone https://gist.github.com/ef8fa15e6f2681d7446367e919c50026.git
 cd vw-docker-compose
 touch .env
 ```
