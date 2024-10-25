@@ -3,11 +3,12 @@ services:
     image: vaultwarden/server:latest
     container_name: vaultwarden
     restart: always
+    volumes:
+      - /vw-data:/data
     environment:
       DOMAIN: ${VAULTWARDEN_DOMAIN} # Your domain
       SIGNUPS_ALLOWED: ${VAULTWARDEN_SIGNUPS_ALLOWED} # Change this to false after you sign up.
-    volumes:
-      - /vw-data:/data
+      ADMIN_TOKEN: ${VAULTWARDEN_ADMIN_TOKEN} # PHC string format for admin page
 
   caddy:
     image: caddy:2
