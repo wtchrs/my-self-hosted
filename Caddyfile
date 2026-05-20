@@ -1,4 +1,4 @@
-{$DOMAIN} {
+(common) {
   log {
     level INFO
     output file {$LOG_FILE} {
@@ -14,6 +14,10 @@
   # (e.g., attachment downloading on Firefox). Try disabling this
   # if you encounter issues.
   encode zstd gzip
+}
+
+{$VW_DOMAIN} {
+  import common
 
   # Proxy everything Rocket
   reverse_proxy vaultwarden:80 {

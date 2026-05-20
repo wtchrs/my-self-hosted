@@ -1,0 +1,5 @@
+caddy-config/
+caddy-data/
+
+.env
+

@@ -15,7 +15,7 @@ services:
     container_name: caddy
     restart: always
     ports:
-      - 80:80  # Needed for the ACME HTTP-01 challenge.
+      - 80:80 # Needed for the ACME HTTP-01 challenge.
       - 443:443
       - 443:443/udp # Needed for HTTP/3.
     volumes:
@@ -23,6 +23,6 @@ services:
       - ./caddy-config:/config
       - ./caddy-data:/data
     environment:
-      DOMAIN: ${VAULTWARDEN_DOMAIN} # Your domain.
-      EMAIL: ${VAULTWARDEN_EMAIL} # The email address to use for ACME registration.
+      VW_DOMAIN: ${VAULTWARDEN_DOMAIN} # Your domain.
+      EMAIL: ${ACME_CHALLENGE_EMAIL} # The email address to use for ACME registration.
       LOG_FILE: "/data/access.log"
