@@ -1,5 +1,5 @@
-caddy-config/
-caddy-data/
+restic.env
+restic-stage/
+restic-cache/
 
 .env
-
