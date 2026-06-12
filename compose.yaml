@@ -4,7 +4,7 @@ services:
     container_name: vaultwarden
     restart: always
     volumes:
-      - /vw-data:/data
+      - /srv/vaultwarden/vaultwarden-data:/data
     environment:
       DOMAIN: ${VAULTWARDEN_DOMAIN} # Your domain
       SIGNUPS_ALLOWED: ${VAULTWARDEN_SIGNUPS_ALLOWED} # Change this to false after you sign up.
@@ -20,8 +20,8 @@ services:
       - 443:443/udp # Needed for HTTP/3.
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - ./caddy-config:/config
-      - ./caddy-data:/data
+      - /srv/vaultwarden/caddy-config:/config
+      - /srv/vaultwarden/caddy-data:/data
     environment:
       VW_DOMAIN: ${VAULTWARDEN_DOMAIN} # Your domain.
       EMAIL: ${ACME_CHALLENGE_EMAIL} # The email address to use for ACME registration.
