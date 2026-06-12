@@ -1,6 +1,6 @@
 # My Self-Hosted Docker Compose Configuration
 
-This gist is a docker compose configuration for a self-hosted [Vaultwarden][vaultwarden].
+This repository is a docker compose configuration for a self-hosted [Vaultwarden][vaultwarden].
 
 This configuration uses [Caddy][caddy] for a reverse proxy.
 `caddy` will automatically configure TLS certificates using ACME HTTP-01 challenge.
@@ -10,11 +10,11 @@ storage such as AWS S3 or Cloudflare R2.
 
 ## Get started
 
-Clone this gist and create `.env` file:
+Clone this repository and create `.env` file:
 
 ```bash
-git clone https://gist.github.com/ef8fa15e6f2681d7446367e919c50026.git vw-docker-compose
-cd vw-docker-compose
+git clone https://github.com/wtchrs/my-self-hosted
+cd my-self-hosted
 cp .env.example .env
 ```
 
